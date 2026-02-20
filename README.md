@@ -1,6 +1,6 @@
 # Hi there, I'm Daniel Johnson 👋
 
-I am a senior Computer Science student at **California State University, Long Beach** (Expected May 2026), specializing in **Artificial Intelligence** and **Distributed Systems**. [cite_start]I maintain a **3.70 GPA** and have been recognized on the President's List.
+I am a senior Computer Science student at **California State University, Long Beach** (Expected May 2026), specializing in **Artificial Intelligence** and **Distributed Systems**. I maintain a **3.70 GPA** and have been recognized on the President's List.
 
 I am passionate about building intelligent agents, optimizing high-dimensional data processing, and designing fault-tolerant distributed networks.
 
